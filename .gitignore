@@ -1,0 +1,4 @@
+.DS_Store
+.claude/
+# Raw brand source files (large GIFs); web-ready copies live in assets/
+Branding/
