@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-panel="home">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,158 +7,114 @@
   <meta name="description" content="Verberant Core helps mission-driven organizations take their next steps with AI, wisely: starting from the work itself and keeping in human hands what belongs there.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Verberant Core">
-  <meta property="og:description" content="Helping mission-driven organizations take their next steps with AI, wisely.">
+  <meta property="og:description" content="Integrity at the core. Service that carries. Helping mission-driven organizations take their next steps with AI, wisely.">
   <meta property="og:image" content="https://verberantcore.com/assets/brand/og-image.png">
-  <meta property="og:url" content="https://verberantcore.com/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="assets/brand/favicon-48.png">
+  <meta name="theme-color" content="#1d1d1c">
+  <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="assets/media/stone-640.webp 640w, assets/media/stone-1080.webp 1080w, assets/media/stone-1530.webp 1530w" imagesizes="100vw">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@400;500;700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#panels">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a class="lockup-h" href="./" aria-label="Verberant Core, home">
-        <img src="assets/brand/mark-256.png" alt="" width="40" height="40">
-        <span>Verberant Core</span>
-      </a>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-          <li class="nav-wide"><a href="#offering">AI with Confidence</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <nav class="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="./" data-panel-link="home">Home</a></li>
+      <li><a href="about/" data-panel-link="about">About</a></li>
+      <li><a href="how-we-help/" data-panel-link="how-we-help">How we help</a></li>
+      <li><a href="mailto:David@VerberantCore.com">Contact</a></li>
+    </ul>
+  </nav>
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
-        <div class="hero-braid">
-          <video muted loop playsinline preload="auto" poster="assets/media/braid-poster.png" aria-hidden="true">
-            <source src="assets/media/braid-turning.mp4" type="video/mp4">
-          </video>
-        </div>
-        <h1 id="hero-title">Helping mission-driven organizations take their next steps with AI, wisely.</h1>
-        <p class="lead">Tuning, not transformation.</p>
+  <div class="scene">
+    <picture class="scene-photo">
+      <source type="image/webp" srcset="assets/media/stone-640.webp 640w, assets/media/stone-1080.webp 1080w, assets/media/stone-1530.webp 1530w" sizes="100vw">
+      <img src="assets/media/stone-1080.jpg" width="1530" height="2720" alt="A tall wall of cut stone in shadow. Far below, a shallow pool with a small fountain bubbling among smooth rocks." fetchpriority="high">
+    </picture>
+
+    <header class="hero">
+      <div class="ring" aria-hidden="true">
+        <svg viewBox="0 0 300 300" focusable="false">
+          <g class="rotor r1"><circle class="c1" cx="150" cy="150" r="100"/></g>
+          <g class="rotor r2"><circle class="c2" cx="150" cy="150" r="100"/></g>
+          <g class="rotor r3"><circle class="c3" cx="150" cy="150" r="100"/></g>
+          <g class="rotor r4"><circle class="c4" cx="150" cy="150" r="100"/></g>
+        </svg>
       </div>
-    </section>
+      <h1 class="logotype"><a href="./" data-panel-link="home">Verberant Core</a></h1>
+    </header>
 
-    <section aria-labelledby="what-title">
-      <div class="wrap split">
-        <div>
-          <p class="eyebrow">What we do</p>
-          <h2 id="what-title">Hear what is true at the core, and bring everything else into tune with it.</h2>
+    <main id="panels" class="panels">
+
+      <!-- ===== Home ===== -->
+      <section class="panel" id="home" aria-label="Home" data-title="Verberant Core">
+        <div class="col-b">
+          <h2 class="tag">Integrity at the core.<br>Service that carries.</h2>
+          <p>Verberant Core helps mission-driven organizations, from churches and ministries to community nonprofits, take their next steps with AI, wisely.</p>
+          <p>We start with the work itself, not the tools: what you are trying to accomplish, how the work really moves, and what should always stay in human hands. Only then does it make sense to ask where AI might help.</p>
+          <p class="contact-line"><a href="mailto:David@VerberantCore.com">David@VerberantCore.com</a></p>
+          <p class="colophon">© 2026 Verberant Core LLC</p>
         </div>
-        <div>
-          <p class="lead">Verberant Core helps mission-driven organizations, from churches and ministries to secular nonprofits, bring their people, practices and tools into tune with their calling, so that new technology like AI serves that calling rather than reshaping it.</p>
-          <p>We don’t start with tools. We start with the work itself: what the organization is trying to accomplish, and what should always remain in human hands because doing it is part of the mission.</p>
+      </section>
+
+      <!-- ===== About ===== -->
+      <section class="panel" id="about" aria-label="About" data-title="About · Verberant Core">
+        <div class="col-a">
+          <h2 class="tag">Verberant Core is led by David McGaw.</h2>
+          <p>David led transformation engagements at McKinsey &amp; Company for federal agencies of more than 100,000 employees and, as a principal at Embarcadero Partners, for Dell, Levi Strauss, SunPower and The Coca-Cola Company.</p>
+          <p>More recently he worked at Google DeepMind, a frontier AI lab, prototyping AI solutions and researching the conditions under which organizations actually adopt them.</p>
+          <p>He has served on lay leadership boards in four churches over thirty years, and has helped startups and ministries choose workflows and software that make the most of staff and volunteer time.</p>
         </div>
-      </div>
-    </section>
-
-    <section aria-labelledby="how-title">
-      <div class="wrap">
-        <p class="eyebrow">How we work</p>
-        <h2 id="how-title">Listen, tune, sound, reverberate.</h2>
-        <ol class="arc">
-          <li style="--strand: var(--vc-sky)">
-            <h3>Listen</h3>
-            <p>Start with the work and the people closest to it: how it really moves, as opposed to how the handbook says it moves.</p>
-          </li>
-          <li style="--strand: var(--vc-ember)">
-            <h3>Tune</h3>
-            <p>Bring practices and tools, including AI, into integrity with the calling. Decide what stays in human hands.</p>
-          </li>
-          <li style="--strand: var(--vc-mustard)">
-            <h3>Sound</h3>
-            <p>Act with clarity: a plain-language policy leaders can stand behind, clear lines of responsibility, and an honest account anyone can repeat.</p>
-          </li>
-          <li style="--strand: var(--vc-leaf)">
-            <h3>Reverberate</h3>
-            <p>Let the work carry outward into service, sustainably, measured in time returned to the mission.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="offering" aria-labelledby="offering-title">
-      <div class="wrap">
-        <p class="eyebrow">A first offering</p>
-        <h2 id="offering-title">AI with Confidence</h2>
-        <div class="split">
-          <div>
-            <p class="lead">Staff are already using AI on their own, and AI features are arriving unannounced inside software organizations already pay for. Most guidance assumes an IT department and a tolerance for risk that an organization built on public trust cannot afford.</p>
-            <p>The usual conversation begins with tools: which to buy, which to try, which to fear. We begin with the work itself. How does it really move? Do the stated processes match what actually gets to the best outcomes? And what should always remain in human hands?</p>
-            <p class="pull">Only then does it make sense to ask where AI might help.</p>
-          </div>
-          <div>
-            <p class="eyebrow">What an organization keeps</p>
-            <ul class="keeps">
-              <li><strong>A policy leaders can stand behind,</strong> organized by what a tool is permitted to do, not by product names that change quickly.</li>
-              <li><strong>Clear responsibility:</strong> who decides whether a new tool may be used, who is accountable when something goes wrong, and who needs to know.</li>
-              <li><strong>An honest account</strong> for staff, board, donors and the people served of what the organization is and isn’t doing with AI.</li>
-              <li><strong>Time returned to the mission,</strong> measured in hours recovered in a specific workflow. We don’t recommend staff cuts.</li>
-            </ul>
-          </div>
+        <div class="col-b">
+          <h3>Why Verberant Core</h3>
+          <p>To help organizations hear what is true at their core and bring their people, practices and tools into tune with it, so that new technology serves their calling rather than reshaping it.</p>
+          <p>Tuning, not transformation.</p>
+          <h3>The name</h3>
+          <p>It comes from a sonnet in Dorothy L. Sayers’ <i>Gaudy Night</i>, in which a spinning top sleeps upright on its point,</p>
+          <p class="quote">“as tension at the verberant core / Of music sleeps.”</p>
+          <p><i>Verberare</i> means to strike; it is the root of <i>reverberate</i>. Integrity is not stillness but energy held in balance, and a struck note carries outward.</p>
+          <p class="soft">The work grows out of David’s own Christian faith, and it is offered gladly to any organization that serves others, of any tradition or none.</p>
+          <p class="contact-line"><a href="mailto:David@VerberantCore.com">David@VerberantCore.com</a></p>
+          <p class="colophon">© 2026 Verberant Core LLC</p>
         </div>
+      </section>
 
-        <h3>Three steps, each complete in itself</h3>
-        <ol class="steps">
-          <li>
-            <span class="step-num" aria-hidden="true">1</span>
-            <h3>A first conversation</h3>
-            <span class="step-time">About half a day</span>
-            <p>A candid account of what AI can and cannot do today, without hype and without alarm. We agree on what success would look like, and you leave with a short written readiness brief.</p>
-          </li>
-          <li>
-            <span class="step-num" aria-hidden="true">2</span>
-            <h3>Understanding the work</h3>
-            <span class="step-time">Four to six weeks</span>
-            <p>We listen to the people closest to one or two priority workflows, never the whole organization, and work with leadership to produce a policy, a governance model, a leadership briefing and a readiness picture.</p>
-          </li>
-          <li>
-            <span class="step-num" aria-hidden="true">3</span>
-            <h3>Optional next steps</h3>
-            <span class="step-time">As needed</span>
-            <p>A small pilot in one workflow, and a light monthly rhythm of check-ins as the tools keep changing.</p>
-          </li>
-        </ol>
-
-        <div class="split reverse">
-          <div class="aside-box">
-            <p class="eyebrow">What we are not</p>
-            <p>We are strategists and guides, not an IT firm. We don’t write code, sell or support any product, or accept fees from any vendor. Our recommendations are advisory, not legal advice. And we will not ask for confidential records about the people an organization serves.</p>
-          </div>
-          <div>
-            <p>Sometimes the wisest finding is to wait. When it is, we say so.</p>
-          </div>
+      <!-- ===== How we help ===== -->
+      <section class="panel" id="how-we-help" aria-label="How we help" data-title="How we help · Verberant Core">
+        <div class="col-a">
+          <h2 class="tag">AI with Confidence</h2>
+          <p>Staff are already using AI on their own, and AI features are arriving unannounced inside software you already pay for. Most guidance assumes an IT department and a tolerance for risk that an organization built on public trust can’t afford.</p>
+          <p>We begin with the work itself. How does it really move? What should always remain in human hands, because doing it is part of the mission? Only then do we ask where AI might help.</p>
+          <h3>What you keep</h3>
+          <ul>
+            <li><strong>A policy leaders can stand behind,</strong> organized by what a tool may do, not by product names that change.</li>
+            <li><strong>Clear responsibility:</strong> who decides, who is accountable, and who needs to know.</li>
+            <li><strong>An honest account</strong> of what you are and aren’t doing with AI.</li>
+            <li><strong>Time returned to the mission.</strong> We don’t recommend staff cuts.</li>
+          </ul>
         </div>
-      </div>
-    </section>
+        <div class="col-b">
+          <h3 style="margin-top:0">Three steps, each complete in itself</h3>
+          <ol class="steps">
+            <li><span class="n">1</span><span><strong>A first conversation</strong><span class="when">About half a day</span>A candid account of what AI can and can’t do today, and a short written readiness brief.</span></li>
+            <li><span class="n">2</span><span><strong>Understanding the work</strong><span class="when">Four to six weeks</span>One or two priority workflows, never the whole organization. You keep a policy, a governance model, a leadership briefing and a readiness picture.</span></li>
+            <li><span class="n">3</span><span><strong>Optional next steps</strong><span class="when">As needed</span>A small pilot in one workflow, and light monthly check-ins as the tools keep changing.</span></li>
+          </ol>
+          <p class="soft">We are strategists and guides, not an IT firm. We don’t sell software or take vendor fees, and we won’t ask for confidential records about the people you serve. Sometimes the wisest finding is to wait. When it is, we say so.</p>
+          <p class="contact-line">If any of this resonates, I would love to talk.<br><a href="mailto:David@VerberantCore.com">David@VerberantCore.com</a></p>
+          <p class="colophon">© 2026 Verberant Core LLC</p>
+        </div>
+      </section>
 
-    <section id="contact" class="contact section-felt" aria-labelledby="contact-title">
-      <div class="wrap">
-        <h2 id="contact-title">If any of this resonates, I would love to talk.</h2>
-        <p><a class="contact-email" href="mailto:David@VerberantCore.com">David@VerberantCore.com</a></p>
-        <p><a href="about.html">About David and the name</a></p>
-      </div>
-    </section>
-  </main>
+    </main>
+  </div>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <span>© 2026 Verberant Core LLC</span>
-      <a href="about.html">About</a>
-    </div>
-  </footer>
-
-  <script src="assets/js/braid.js"></script>
+  <script src="assets/js/panels.js"></script>
 </body>
 </html>

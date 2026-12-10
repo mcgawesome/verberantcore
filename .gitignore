@@ -1,4 +1,6 @@
 .DS_Store
 .claude/
-# Raw brand source files (large GIFs); web-ready copies live in assets/
+# Raw brand source files (large); web-ready copies live in assets/
 Branding/
+# David's motion design bench (source for the ring; large exports)
+motiondesign/
