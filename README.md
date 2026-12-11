@@ -9,6 +9,8 @@ Placeholder website for Verberant Core LLC, following `docs/design-brief-v3.md`.
 - **All content lives in `index.html`.** After editing it, run `tools/make-pages.sh`, which copies it to `about/index.html` and `how-we-help/index.html` so each panel has a real address.
 - `assets/css/site.css`: every color, size, space and motion value is a CSS custom property at the top. The ring's colors, band width, offset and timing (`--vc-ring-*`) can be tuned live in the browser's dev tools.
 - `assets/js/panels.js`: panel switching (links, arrow keys, swipe, Back button). Without JavaScript the panels simply stack.
+- `assets/js/contact.js`: the contact form, and the email address, which is stored encoded (`data-x`) and assembled in the browser so bots reading the source don't find it. There are no `mailto:` links.
+- `tools/contact-form.gs`: the form's backend, a Google Apps Script web app. Setup steps are at the top of the file. Put its URL in the form's `data-endpoint` in `index.html`, then run `tools/make-pages.sh`.
 - `?nav=scroll` on any address shows the vertical-scrolling alternative for comparison.
 
 ## Preview locally

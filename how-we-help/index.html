@@ -29,7 +29,7 @@
       <li><a href="./" data-panel-link="home">Home</a></li>
       <li><a href="about/" data-panel-link="about">About</a></li>
       <li><a href="how-we-help/" data-panel-link="how-we-help">How we help</a></li>
-      <li><a href="mailto:David@VerberantCore.com">Contact</a></li>
+      <li><a href="contact/" data-panel-link="contact">Contact</a></li>
     </ul>
   </nav>
 
@@ -59,7 +59,7 @@
           <h2 class="tag">Integrity at the core.<br>Service that carries.</h2>
           <p>Verberant Core helps mission-driven organizations, from churches and ministries to community nonprofits, take their next steps with AI, wisely.</p>
           <p>We start with the work itself, not the tools: what you are trying to accomplish, how the work really moves, and what should always stay in human hands. Only then does it make sense to ask where AI might help.</p>
-          <p class="contact-line"><a href="mailto:David@VerberantCore.com">David@VerberantCore.com</a></p>
+          <p class="contact-line"><a href="contact/" data-panel-link="contact">Get in touch</a></p>
           <p class="colophon">© 2026 Verberant Core LLC</p>
         </div>
       </section>
@@ -81,7 +81,7 @@
           <p class="quote">“as tension at the verberant core / Of music sleeps.”</p>
           <p><i>Verberare</i> means to strike; it is the root of <i>reverberate</i>. Integrity is not stillness but energy held in balance, and a struck note carries outward.</p>
           <p class="soft">The work grows out of David’s own Christian faith, and it is offered gladly to any organization that serves others, of any tradition or none.</p>
-          <p class="contact-line"><a href="mailto:David@VerberantCore.com">David@VerberantCore.com</a></p>
+          <p class="contact-line"><a href="contact/" data-panel-link="contact">Get in touch</a></p>
           <p class="colophon">© 2026 Verberant Core LLC</p>
         </div>
       </section>
@@ -108,14 +108,60 @@
             <li><span class="n">3</span><span><strong>Optional next steps</strong><span class="when">As needed</span>A small pilot in one workflow, and light monthly check-ins as the tools keep changing.</span></li>
           </ol>
           <p class="soft">We are strategists and guides, not an IT firm. We don’t sell software or take vendor fees, and we won’t ask for confidential records about the people you serve. Sometimes the wisest finding is to wait. When it is, we say so.</p>
-          <p class="contact-line">If any of this resonates, I would love to talk.<br><a href="mailto:David@VerberantCore.com">David@VerberantCore.com</a></p>
+          <p class="contact-line">If any of this resonates, I would love to talk.<br><a href="contact/" data-panel-link="contact">Get in touch</a></p>
           <p class="colophon">© 2026 Verberant Core LLC</p>
         </div>
       </section>
 
+
+      <!-- ===== Contact ===== -->
+      <section class="panel" id="contact" aria-label="Contact" data-title="Contact · Verberant Core">
+        <div class="col-a">
+          <h2 class="tag">Let’s talk.</h2>
+          <p>Tell us a little about your organization and what’s on your mind. David reads every message himself and will be in touch.</p>
+          <p class="soft">Prefer email? Write to <span class="email" data-x="bW9jLmVyb0N0bmFyZWJyZVZAZGl2YUQ="><noscript>David at VerberantCore dot com</noscript></span></p>
+        </div>
+        <div class="col-b">
+          <!-- data-endpoint: the Google Apps Script web app URL (see tools/contact-form.gs) -->
+          <form class="contact-form" data-endpoint="" novalidate>
+            <div class="field">
+              <label for="cf-name">Your name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+            </div>
+            <fieldset class="field">
+              <legend>How should David reach you?</legend>
+              <div class="choices">
+                <label><input type="radio" name="method" value="email" checked> Email</label>
+                <label><input type="radio" name="method" value="phone"> Phone</label>
+              </div>
+            </fieldset>
+            <div class="field" data-for="email">
+              <label for="cf-email">Email address</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200">
+              <p class="hint">We’ll send you a short note to confirm your message arrived.</p>
+            </div>
+            <div class="field" data-for="phone">
+              <label for="cf-phone">Phone number</label>
+              <input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="6" maxlength="5000" required></textarea>
+            </div>
+            <div class="field trap" aria-hidden="true">
+              <label for="cf-website">Leave this empty</label>
+              <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <button type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="colophon">© 2026 Verberant Core LLC</p>
+        </div>
+      </section>
     </main>
   </div>
 
+  <script src="assets/js/contact.js"></script>
   <script src="assets/js/panels.js"></script>
 </body>
 </html>

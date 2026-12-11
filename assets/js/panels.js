@@ -13,7 +13,7 @@
 
   var order = panels.map(function (p) { return p.id; });
   var base = new URL(document.baseURI);
-  var paths = { home: '', about: 'about/', 'how-we-help': 'how-we-help/' };
+  var paths = { home: '', about: 'about/', 'how-we-help': 'how-we-help/', contact: 'contact/' };
   var scrollMode = new URLSearchParams(location.search).get('nav') === 'scroll';
 
   function urlFor(id) {

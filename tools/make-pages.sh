@@ -14,3 +14,4 @@ make_page () {
 }
 make_page about "About · Verberant Core"
 make_page how-we-help "How we help · Verberant Core"
+make_page contact "Contact · Verberant Core"
