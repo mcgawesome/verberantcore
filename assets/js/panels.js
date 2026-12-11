@@ -76,6 +76,52 @@
     return /ms$/.test(v) ? n : n * 1000;
   }
 
+  var logo = document.querySelector('.logotype');
+  var ring = document.querySelector('.ring');
+  var wide = window.matchMedia('(min-width: 721px)');
+  var logoAnim = null;
+
+  // Inner pages: the logotype moves to the top of the page and shrinks (see .is-inner in site.css).
+  // The move is animated from wherever it is now to where the new layout puts it.
+  function setInner(inner, animate) {
+    if (!logo) return;
+    if (logoAnim) { logoAnim.cancel(); logoAnim = null; }
+    var first = logo.getBoundingClientRect();
+    root.classList.toggle('is-inner', inner);
+    if (!animate || !logo.animate) return;
+    var last = logo.getBoundingClientRect();
+    var dx = first.left - last.left;
+    var dy = first.top - last.top;
+    var s = first.width / (last.width || 1);
+    if (Math.abs(dx) < 1 && Math.abs(dy) < 1 && Math.abs(s - 1) < 0.01) return;
+    logoAnim = logo.animate(
+      [
+        { transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + s + ')' },
+        { transform: 'none' }
+      ],
+      { duration: ms('--vc-logo-move', 620), easing: 'cubic-bezier(0.22, 0.61, 0.36, 1)' }
+    );
+  }
+
+  // Inner pages: lift the left column so its subhead is centered on the ring.
+  function alignLeft(panel) {
+    var col = panel && panel.querySelector('.col-a');
+    if (!col) return;
+    col.style.marginTop = '';
+    var tag = col.querySelector('.tag');
+    if (!wide.matches || !tag || !ring) return;
+    var r = ring.getBoundingClientRect();
+    var t = tag.getBoundingClientRect();
+    col.style.marginTop = Math.round((r.top + r.height / 2) - (t.top + t.height / 2)) + 'px';
+  }
+
+  function realign() { alignLeft(document.getElementById(current)); }
+
+  setInner(current !== 'home', false);
+  realign();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(realign);
+  window.addEventListener('resize', realign);
+
   function show(id, opts) {
     opts = opts || {};
     if (id === current || order.indexOf(id) < 0) return;
@@ -100,9 +146,15 @@
       from.className = 'panel';
       to.hidden = false;
       to.className = 'panel is-entering' + (forward ? '' : ' from-left');
-      if (window.scrollY > to.getBoundingClientRect().top + window.scrollY - 80) {
+      var homeChange = (id === 'home') !== (from.id === 'home');
+      if (homeChange && window.scrollY > 0) {
+        window.scrollTo(0, 0); // jump, so the logotype's move starts and ends where you can see it
+      } else if (window.scrollY > to.getBoundingClientRect().top + window.scrollY - 80) {
         window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
       }
+      // The logotype moves at the same moment the new text slides in
+      setInner(id !== 'home', !reduce);
+      alignLeft(to);
       if (opts.focus) to.focus({ preventScroll: true });
       setTimeout(function () {
         if (my === seq) to.className = 'panel';
